@@ -3,10 +3,10 @@
     <channel>
         <title>Asobi</title>
         <item>
-            <title>1.0.23</title>
-            <pubDate>Thu, 26 Nov 2026 14:00:44 -0800</pubDate>
-            <sparkle:version>2363</sparkle:version>
-            <sparkle:shortVersionString>1.0.23</sparkle:shortVersionString>
+            <title>1.0.24</title>
+            <pubDate>Tue, 01 Dec 2026 15:42:17 -0800</pubDate>
+            <sparkle:version>2434</sparkle:version>
+            <sparkle:shortVersionString>1.0.24</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<meta charset="utf-8">
@@ -20,13 +20,18 @@ h3 { font-size: 13px; margin: 14px 0 4px; }
 .earlier { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #777; margin: 18px 0 2px; }
 hr { border: 0; border-top: 1px solid #ddd; margin: 16px 0 0; }
 </style>
-<h2>Asobi 1.0.22 (build 2357) <span class="when">Nov 26, 2026</span></h2>
+<h2>Asobi 1.0.24 (build 2434) <span class="when">Dec 1, 2026</span></h2>
+<ul>
+<li><b>Guides on a live picture.</b> The Live window has a Guides menu: action safe (93%) and title safe (90%), broadcast and cinema crops (2.39, 2.00, 1.85, 16:9, 4:3) with both safe areas inside, and social crops (9:16, 4:5, 1:1). A crop dims the picture outside it, and the guides stay on the picture as you zoom.</li>
+<li><b>The Autonomy menu bar.</b> Asobi offers, once, to install the Autonomy menu bar app, which now holds Live and keeps the studio's apps up to date. Asobi &gt; Autonomy Menu Bar… opens it, or installs it if it isn't there yet.</li>
+</ul>
+<hr>
+<div class="earlier">Earlier updates</div>
+<h3>1.0.23 (build 2363) <span class="when">Nov 26, 2026</span></h3>
 <h2>Asobi 1.0.23 (build 2363)</h2>
 <ul>
 <li><b>A new icon.</b> Asobi now wears the Autonomy family's icon: the studio's halftone collage in Asobi's blue, with the same white figure. The iPhone app and the web page follow.</li>
 </ul>
-<hr>
-<div class="earlier">Earlier updates</div>
 <h3>1.0.22 (build 2357) <span class="when">Nov 25, 2026</span></h3>
 <ul>
 <li><b>Live links with a passphrase.</b> When a live link needs a passphrase, Asobi asks for it as the link opens. The words come from whoever sent the link.</li>
@@ -58,9 +63,33 @@ hr { border: 0; border-top: 1px solid #ddd; margin: 16px 0 0; }
 <ul>
 <li><b>Showcases no longer get stuck packaging.</b> Some clips stopped for good on "Packaging it for streaming — 1 of 3" while their picture and sound were joined into one stream. They now finish, and if packaging ever stalls the showcase stops with a reason instead of waiting forever.</li>
 </ul>
-<h3>1.0.16 (build 2304) <span class="when">Nov 20, 2026</span></h3>
+]]></description>
+            <enclosure url="https://review.byautonomy.com/download/asobi/Asobi-1.0.24.2434.zip" length="99021600" type="application/octet-stream" sparkle:edSignature="jMOm7LgfqbD98jwmn13xrF2OXaN9T3ZILeLMFS7WVLuTRbqgfdqi3TBFf8GjeV+WUKEcc89O5cx8grkbUBY1AQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2434-2363.delta" sparkle:deltaFrom="2363" length="2618962" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5SaT6SnnWZEecrIXAzS111R6dRdv07O32/++emVfrlTad64lUW2+b2A4HCQiIMZOrj081yXz+bZbDf6lJNsJDg=="/>
+                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2434-2357.delta" sparkle:deltaFrom="2357" length="4690034" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jVOxC6F6Imnhe++rnbFwD9r9+Eyv8YUG888ONGBiw6302vSr55jRqBmNh8A6rrllGN7UzE7WhxIPR25kBY5KAQ=="/>
+                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2434-2340.delta" sparkle:deltaFrom="2340" length="4815046" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FMBHCo/DYRnGVE79KAmUKzpA/Ikj4T+8nfl+q5UXC0bbbTFRfPIrTHSy/3FvOdMs3uI5O8n48gaqfWpi/koRBA=="/>
+                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2434-2325.delta" sparkle:deltaFrom="2325" length="5493146" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+gcHOBbziq5G3IAOwdd1ntaWyyc3m7/2IhkEZiEg2f2wXztEEBSB50Rn8ydW9mKoQvmj8nwoRyujWI5JmT75Cw=="/>
+                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2434-2318.delta" sparkle:deltaFrom="2318" length="5495462" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="x2XJFBkYfxlmq4Kp83U7xnr3SaxqKKo6g0DgCqKRYG+wMsHoJ9FtIn/mW8WLnXJqfDLc/7ARJoORw7t2J74mDw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.0.23</title>
+            <pubDate>Thu, 26 Nov 2026 14:00:44 -0800</pubDate>
+            <sparkle:version>2363</sparkle:version>
+            <sparkle:shortVersionString>1.0.23</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<style>
+:root { color-scheme: light dark; }
+body { font-family: -apple-system, 'Helvetica Neue', sans-serif; font-size: 13px; color: #1a1a1a; margin: 12px; }
+@media (prefers-color-scheme: dark) { body { color: #e6e6e6; } }
+h2 { font-size: 15px; margin: 0 0 8px; } ul { margin: 4px 0 10px; padding-left: 20px; } li { margin-bottom: 3px; }
+</style>
+<h2>Asobi 1.0.22 (build 2357)</h2>
+<h2>Asobi 1.0.23 (build 2363)</h2>
 <ul>
-<li><b>Showcases and web links no longer stall taking the sound.</b> The clip's sound is read from the original once and reused, instead of up to three times, so a long movie on the server prepares much faster. The line under the bar shows the sound's progress, and if it stops moving for a minute the share goes on without it rather than waiting forever.</li>
+<li><b>A new icon.</b> Asobi now wears the Autonomy family's icon: the studio's halftone collage in Asobi's blue, with the same white figure. The iPhone app and the web page follow.</li>
 </ul>
 ]]></description>
             <enclosure url="https://review.byautonomy.com/download/asobi/Asobi-1.0.23.2363.zip" length="98949651" type="application/octet-stream" sparkle:edSignature="0gfr9wSJZ9xnG/JUfSD4m6G8W9ti1WmPswRo5k8I4xqRGja5ujkcUe7nRbqFori8lySm5MnrQEWl3E3k/JMkBQ=="/>
@@ -99,35 +128,6 @@ h2 { font-size: 15px; margin: 0 0 8px; } ul { margin: 4px 0 10px; padding-left: 
                 <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2357-2318.delta" sparkle:deltaFrom="2318" length="3281970" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UXvDoU4L7NvNRD2rXdRftWvVUSmtIgdUaraw9ABV9t0RSY/eEPWzUTDGMEz4+WJk4kFkYgK2SrMolQV5o3pCDw=="/>
                 <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2357-2315.delta" sparkle:deltaFrom="2315" length="3481730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="lGbc3Bi2s8bFImI58P3CEahSQlg/bg6bpfegkQqXAv8QDS3UTN1Sqs4P6Icjw3sIiXRgsul+f5CAntHTS4SjCw=="/>
                 <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2357-2307.delta" sparkle:deltaFrom="2307" length="3488478" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BcsHoNUp4JzNXvGl6a9SHxkobAkJFNDqXJZCrgEa20Tl6K0GD5IwC4ZoE24Fk5Hf35QESICXJE5HghB/6U3FDA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.21</title>
-            <pubDate>Tue, 24 Nov 2026 18:48:27 -0800</pubDate>
-            <sparkle:version>2340</sparkle:version>
-            <sparkle:shortVersionString>1.0.21</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<style>
-:root { color-scheme: light dark; }
-body { font-family: -apple-system, 'Helvetica Neue', sans-serif; font-size: 13px; color: #1a1a1a; margin: 12px; }
-@media (prefers-color-scheme: dark) { body { color: #e6e6e6; } }
-h2 { font-size: 15px; margin: 0 0 8px; } ul { margin: 4px 0 10px; padding-left: 20px; } li { margin-bottom: 3px; }
-</style>
-<h2>Asobi 1.0.21 (build 2340)</h2>
-<ul>
-<li><b>Live pictures.</b> A live link from a grading Mac opens in its own window: File &rsaquo; Open Live Link&hellip;, a link pasted into Join a Review, or Open in Asobi Review on the live page. The picture is shown through Asobi's color like a Rec.709 movie, with its sound. Quality follows your connection (Auto) or picks Full, HD or Low, and full screen fades the bar away while the mouse is still.</li>
-<li><b>Display warnings.</b> When Night Shift or True Tone is changing the picture's color, an amber Display chip appears in the bar. It can turn them off while you review, and Asobi turns them back on when it quits. On an XDR display it suggests the HDTV Video (BT.709-BT.1886) preset for Rec.709 work. Settings &rsaquo; Interface &rsaquo; Display Warnings turns the chip off.</li>
-<li><b>Asobi Live for grading Macs.</b> File &rsaquo; Download Asobi Live&hellip; gets the sender that puts a grading Mac's picture and sound on a live link. It needs a license from the studio; Macs on the studio network get one by themselves.</li>
-</ul>
-]]></description>
-            <enclosure url="https://review.byautonomy.com/download/asobi/Asobi-1.0.21.2340.zip" length="99042587" type="application/octet-stream" sparkle:edSignature="+JppIOkZ7VX2T00gaoiyJrzrP2ypVZ42j/ZzvhKOOtSHoTrm+IFiFJsA4V+ES3gz6rreik8woYWZToAZoXw6Cw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2340-2325.delta" sparkle:deltaFrom="2325" length="3188022" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wUBv+Az4kxc9IsAUq5vCxXUBDhPWUMPVHOlui/6glNxyh/1z6WJ1ky7hSZrM1yg97T/+k0C+VEDfzXrcQX9GAQ=="/>
-                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2340-2318.delta" sparkle:deltaFrom="2318" length="3174586" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tgzVC6gldC8ZHEDubNYgEy4GYpj2zdzCZFU6Hsgoua9ToU+Db/mepLFQMLok8Tx9iIkkGjuKb0cUBKZyGDYuBA=="/>
-                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2340-2315.delta" sparkle:deltaFrom="2315" length="3400346" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dYG4KjeskGz+RvejTdGvq7ixR0/Cyx0GqDjgCkZzut9Vk3aKNQw3rpejLaxi4xNmdn4BIpN6MalFEv+0SfBfDw=="/>
-                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2340-2307.delta" sparkle:deltaFrom="2307" length="3383338" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="N818RXi6mCUZClKdXJ25DrKZbs/fre5NuCIdcwd8TckdS6VmUH5HLHwviz45VA8jNAFET4eaj59i3OLIzKRzAA=="/>
-                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2340-2304.delta" sparkle:deltaFrom="2304" length="3409334" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OUStMc8wIkIYeauXn0v26zvHml5/XNLptf82PMSw4H7HsqNCV+W80a02Yrw675VP0FW4ERj5oj/+yNM6MsbEDA=="/>
             </sparkle:deltas>
         </item>
     </channel>

@@ -3,10 +3,10 @@
     <channel>
         <title>Asobi Review</title>
         <item>
-            <title>1.0.26</title>
-            <pubDate>Wed, 02 Dec 2026 22:17:44 -0800</pubDate>
-            <sparkle:version>2446</sparkle:version>
-            <sparkle:shortVersionString>1.0.26</sparkle:shortVersionString>
+            <title>1.0.27</title>
+            <pubDate>Thu, 03 Dec 2026 10:00:16 -0800</pubDate>
+            <sparkle:version>2450</sparkle:version>
+            <sparkle:shortVersionString>1.0.27</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<meta charset="utf-8">
@@ -20,12 +20,17 @@ h3 { font-size: 13px; margin: 14px 0 4px; }
 .earlier { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #777; margin: 18px 0 2px; }
 hr { border: 0; border-top: 1px solid #ddd; margin: 16px 0 0; }
 </style>
-<h2>Asobi Review 1.0.26 (build 2446) <span class="when">Dec 2, 2026</span></h2>
+<h2>Asobi Review 1.0.27 (build 2450) <span class="when">Dec 3, 2026</span></h2>
 <ul>
-<li><b>Security.</b> Connections to the studio use HTTPS throughout.</li>
+<li><b>Kitsu two-factor sign-in.</b> If your Kitsu account uses an authenticator app, type its code when Asobi asks for it. Asobi tells you when Kitsu wants a code, when a code didn't work, and when your account needs two-factor set up in Kitsu first.</li>
+<li><b>Fewer sign-ins.</b> Your Kitsu sign-in renews itself, so Asobi asks for your password and code about every two weeks instead of every week.</li>
 </ul>
 <hr>
 <div class="earlier">Earlier updates</div>
+<h3>1.0.26 (build 2446) <span class="when">Dec 2, 2026</span></h3>
+<ul>
+<li><b>Security.</b> Connections to the studio use HTTPS throughout.</li>
+</ul>
 <h3>1.0.25 (build 2443) <span class="when">Dec 2, 2026</span></h3>
 <ul>
 <li><b>A steadier Live window.</b> Going from Live to Paused, or to Connecting, no longer shifts the buttons along the bar.</li>
@@ -56,10 +61,32 @@ hr { border: 0; border-top: 1px solid #ddd; margin: 16px 0 0; }
 <li><b>Joining a review in progress.</b> Someone who joins late now gets every comment on the right shot. A few could land on the shot they were leaving.</li>
 <li><b>Next and previous comment across shots.</b> In a cut movie, Command-] past a shot's last comment goes on to the next shot that has one, and Command-[ goes back the same way.</li>
 </ul>
-<h3>1.0.19 (build 2318) <span class="when">Nov 21, 2026</span></h3>
+]]></description>
+            <enclosure url="https://review.byautonomy.com/download/review/AsobiReview-1.0.27.2450.zip" length="76939532" type="application/octet-stream" sparkle:edSignature="mvOKzekhx9qPZ8Qnm2kdyAmEa3U7lCz3FhoveZ2hrVjK/zSaN+MoK3GwzkeN2EKGGNIWbyGiQJZ8wHceSxnvCQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2450-2446.delta" sparkle:deltaFrom="2446" length="2909814" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zqV3+HkUKfiRvKDRCGHRU60r7hJp9b2CpO8cMG+R+rwTnbvNABH0mMoQRn0Fd9UNitH85uwXyr7bqi/MzNsCDg=="/>
+                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2450-2443.delta" sparkle:deltaFrom="2443" length="3334650" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="v3zt5Dt6H1K+e5+j29ae8JVE2OE5z/kD442NkZC+7aEV5tJ4tNQpDS423uc3J/w0YIvHB3kFcJOznek3wtVFAQ=="/>
+                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2450-2434.delta" sparkle:deltaFrom="2434" length="3602138" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dsbjs9iJxe7AIK4luYHHxhYQUrSmjZ4csrX6sK4MpGaFuv1pGHb92zmN1MtpL1m7OlVQQEtYVnNZecBZ1ZfXDw=="/>
+                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2450-2363.delta" sparkle:deltaFrom="2363" length="3997090" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wiUzTqxUMqnUL4bdeu4IB2XpPrVfWlYzn96bThm8k1A97RVtXTcQYXodISiLSUHwirSn+pkHl8aQ+UW2aTNlAw=="/>
+                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2450-2357.delta" sparkle:deltaFrom="2357" length="6066498" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="sK/z3SLeMTF8wQ+Cyy8txDUl+CK+PUIVNBuMga31UEvw4RGO/j26oMDe3x4iApdWfGYthbQ73z5dtADbjj7QDA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.0.26</title>
+            <pubDate>Wed, 02 Dec 2026 22:17:44 -0800</pubDate>
+            <sparkle:version>2446</sparkle:version>
+            <sparkle:shortVersionString>1.0.26</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<style>
+:root { color-scheme: light dark; }
+body { font-family: -apple-system, 'Helvetica Neue', sans-serif; font-size: 13px; color: #1a1a1a; margin: 12px; }
+@media (prefers-color-scheme: dark) { body { color: #e6e6e6; } }
+h2 { font-size: 15px; margin: 0 0 8px; } ul { margin: 4px 0 10px; padding-left: 20px; } li { margin-bottom: 3px; }
+</style>
+<h2>Asobi Review 1.0.26 (build 2446)</h2>
 <ul>
-<li><b>Kitsu comments are in date order.</b> In This shot, a frame's notes from the review come first, in the order they were written, then its Kitsu comments, newest first.</li>
-<li><b>Filter the notes.</b> The filter button beside Export shows four pop-ups: Who, When, Version and From (this review or Kitsu). The list says how many notes it is showing, and Clear brings them all back. It works in This shot, Whole movie and the Kitsu tab, stays on this Mac, and exports still take every note.</li>
+<li><b>Security.</b> Connections to the studio use HTTPS throughout.</li>
 </ul>
 ]]></description>
             <enclosure url="https://review.byautonomy.com/download/review/AsobiReview-1.0.26.2446.zip" length="76933817" type="application/octet-stream" sparkle:edSignature="dagvi4UkradLJRTqQwBJA6sF69UbJGS33K/1lO/4l6G57grzRp2nIADmBajdBdaodKfuBA9HNWn1goyC9701Bg=="/>
@@ -97,33 +124,6 @@ h2 { font-size: 15px; margin: 0 0 8px; } ul { margin: 4px 0 10px; padding-left: 
                 <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2443-2357.delta" sparkle:deltaFrom="2357" length="4812014" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CSrf1yxywKJhmaS9mv1mmF+w/Sm5UU5NR1xyyaHzgW6Ky4Z1SWy3SIKW4xDIM1BmIcZewWKTX+Y8QmaltK9iCA=="/>
                 <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2443-2340.delta" sparkle:deltaFrom="2340" length="4957770" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CrIHmvLAk2z0o037airCGXpGdNsE8uiZ5gCBbDqx5uXWhFkinKskHdSD+CL0E5UoKT+QgCeD7axlyJvr7M81Dg=="/>
                 <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2443-2325.delta" sparkle:deltaFrom="2325" length="5439878" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+CKQRw07l8IylaammDK5ip0cHEtgF7bzFcD506qY8aTLKzdSLxdjqB1OhRdH2JVXfVFJtCn5pCVVjbi6axUDAg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.24</title>
-            <pubDate>Tue, 01 Dec 2026 15:46:21 -0800</pubDate>
-            <sparkle:version>2434</sparkle:version>
-            <sparkle:shortVersionString>1.0.24</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<style>
-:root { color-scheme: light dark; }
-body { font-family: -apple-system, 'Helvetica Neue', sans-serif; font-size: 13px; color: #1a1a1a; margin: 12px; }
-@media (prefers-color-scheme: dark) { body { color: #e6e6e6; } }
-h2 { font-size: 15px; margin: 0 0 8px; } ul { margin: 4px 0 10px; padding-left: 20px; } li { margin-bottom: 3px; }
-</style>
-<h2>Asobi Review 1.0.24 (build 2434)</h2>
-<ul>
-<li><b>Guides on a live picture.</b> The Live window has a Guides menu: action safe (93%) and title safe (90%), broadcast and cinema crops (2.39, 2.00, 1.85, 16:9, 4:3) with both safe areas inside, and social crops (9:16, 4:5, 1:1). A crop dims the picture outside it, and the guides stay on the picture as you zoom.</li>
-</ul>
-]]></description>
-            <enclosure url="https://review.byautonomy.com/download/review/AsobiReview-1.0.24.2434.zip" length="76928235" type="application/octet-stream" sparkle:edSignature="yyNUMLgaLD2NRcEC7Ox88s/dZENyFLEH/muKgiFZwV1ybqLwqXKagaXIeXAt/0pndhTLVmFf5b7QrdCM+ifCAA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2434-2363.delta" sparkle:deltaFrom="2363" length="2615802" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Zh+InE8au4QVfY72IYUYGWz3Ucu8wuzLb3Hs4Dq+Pva6bzwCXe2ZpBYPbUfJIrW+te8Mql7Hiwv1KE4DoDJ0BA=="/>
-                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2434-2357.delta" sparkle:deltaFrom="2357" length="4688226" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+f/c/0Xoyg8bU70yzvKn3KdJYD0Fwto4ExIrIcIah2vOK4k4ya3ZWQB/lHQu+iMhDd4x2bNqCsCgMn63OdnvBA=="/>
-                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2434-2340.delta" sparkle:deltaFrom="2340" length="4809094" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mZGtt/ewUyug4cj6r015Sdi974MjuBvYoWgmO4GW9SqPGmygghjtzjCsxfisyJFpLc1CoVmI+U/60/Bh7sqTDg=="/>
-                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2434-2325.delta" sparkle:deltaFrom="2325" length="5479582" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hDAPxNw2W+t7V3zjQ6HjCR5Us37mmoTQRtvdoiTnltnZ2SWvMGKoGCPq7ZwG/BPaWwKgofhOBsUXYC+QidodCw=="/>
-                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2434-2318.delta" sparkle:deltaFrom="2318" length="5499162" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fzCCzsHfKGmYBIVFL2eT5XZ5wAjnqiJxd+YuUhsKtZAkLCi3jlj8KehKyogukJAVl8IXNyZYAm20BxpkYIFtDw=="/>
             </sparkle:deltas>
         </item>
     </channel>

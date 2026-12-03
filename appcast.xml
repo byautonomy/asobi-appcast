@@ -3,10 +3,10 @@
     <channel>
         <title>Asobi</title>
         <item>
-            <title>1.0.24</title>
-            <pubDate>Tue, 01 Dec 2026 15:42:17 -0800</pubDate>
-            <sparkle:version>2434</sparkle:version>
-            <sparkle:shortVersionString>1.0.24</sparkle:shortVersionString>
+            <title>1.0.25</title>
+            <pubDate>Wed, 02 Dec 2026 21:51:48 -0800</pubDate>
+            <sparkle:version>2443</sparkle:version>
+            <sparkle:shortVersionString>1.0.25</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<meta charset="utf-8">
@@ -20,13 +20,18 @@ h3 { font-size: 13px; margin: 14px 0 4px; }
 .earlier { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #777; margin: 18px 0 2px; }
 hr { border: 0; border-top: 1px solid #ddd; margin: 16px 0 0; }
 </style>
-<h2>Asobi 1.0.24 (build 2434) <span class="when">Dec 1, 2026</span></h2>
+<h2>Asobi 1.0.25 (build 2443) <span class="when">Dec 2, 2026</span></h2>
+<ul>
+<li><b>A steadier Live window.</b> Going from Live to Paused, or to Connecting, no longer shifts the buttons along the bar.</li>
+<li><b>Kitsu over HTTPS.</b> Asobi always reaches the studio's Kitsu over HTTPS, so your sign-in and uploads are encrypted. An older http:// address in Settings is upgraded for you.</li>
+</ul>
+<hr>
+<div class="earlier">Earlier updates</div>
+<h3>1.0.24 (build 2434) <span class="when">Dec 1, 2026</span></h3>
 <ul>
 <li><b>Guides on a live picture.</b> The Live window has a Guides menu: action safe (93%) and title safe (90%), broadcast and cinema crops (2.39, 2.00, 1.85, 16:9, 4:3) with both safe areas inside, and social crops (9:16, 4:5, 1:1). A crop dims the picture outside it, and the guides stay on the picture as you zoom.</li>
 <li><b>The Autonomy menu bar.</b> Asobi offers, once, to install the Autonomy menu bar app, which now holds Live and keeps the studio's apps up to date. Asobi &gt; Autonomy Menu Bar… opens it, or installs it if it isn't there yet.</li>
 </ul>
-<hr>
-<div class="earlier">Earlier updates</div>
 <h3>1.0.23 (build 2363) <span class="when">Nov 26, 2026</span></h3>
 <h2>Asobi 1.0.23 (build 2363)</h2>
 <ul>
@@ -59,9 +64,33 @@ hr { border: 0; border-top: 1px solid #ddd; margin: 16px 0 0; }
 <ul>
 <li><b>The grade works on clips shown As on this Mac.</b> The Grade panel used to do nothing there. Now the picture still looks exactly as macOS shows it until you grade, and the grade goes on top, for a quick check. For a fully managed grade, choose a preset in the Color pop-up.</li>
 </ul>
-<h3>1.0.17 (build 2307) <span class="when">Nov 20, 2026</span></h3>
+]]></description>
+            <enclosure url="https://review.byautonomy.com/download/asobi/Asobi-1.0.25.2443.zip" length="99024712" type="application/octet-stream" sparkle:edSignature="osVxPeghCqgAQuaPFDemeleHgqTLEsWmREo6vkRiToDgU04MPI0FtvN9sm2gjcGn3aEgEJKJzK5dJXMRmjULAA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2443-2434.delta" sparkle:deltaFrom="2434" length="2115166" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dRlYCCN8yQMp/d5x4FDlZZxycTI+FC/nKg33VMHiT0dSk+WDXHu5WJegb9L13YUiKKVa8agJah6cx0O7s1IDDw=="/>
+                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2443-2363.delta" sparkle:deltaFrom="2363" length="2746182" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="E+5DsQxqbEraJ4glgxLLnFP6grsUq0fBhnGKcFmEDJYEvSbklfgcnsYZ8+vbgJrYge5LkLYmuSsjZhc7UtNyAA=="/>
+                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2443-2357.delta" sparkle:deltaFrom="2357" length="4816446" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="w5ZMpsYs84FTE6thTedcdlCryzbCzpmaDrvH2x30E9FPBnFj05622YL5PW0+ogJpcGEDkM/sIN1XdYBmO2jjDw=="/>
+                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2443-2340.delta" sparkle:deltaFrom="2340" length="4957002" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0efEe+Odh2CmnHO8csn/CQKre3O1dJAVXrvllhDqCH69/J0GeqBTktnkCQHrmWLpnRpwaXj56+trnkB9mKt2BA=="/>
+                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2443-2325.delta" sparkle:deltaFrom="2325" length="5438330" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6PsWOovcgtd0eS9m8v7aB6/77Bk5bfIYLAeiaFcjeP6ENH2cimtYKFF7/oMYf/Htp3DwEjoAAzXfkwYQCb2FAg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.0.24</title>
+            <pubDate>Tue, 01 Dec 2026 15:42:17 -0800</pubDate>
+            <sparkle:version>2434</sparkle:version>
+            <sparkle:shortVersionString>1.0.24</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<style>
+:root { color-scheme: light dark; }
+body { font-family: -apple-system, 'Helvetica Neue', sans-serif; font-size: 13px; color: #1a1a1a; margin: 12px; }
+@media (prefers-color-scheme: dark) { body { color: #e6e6e6; } }
+h2 { font-size: 15px; margin: 0 0 8px; } ul { margin: 4px 0 10px; padding-left: 20px; } li { margin-bottom: 3px; }
+</style>
+<h2>Asobi 1.0.24 (build 2434)</h2>
 <ul>
-<li><b>Showcases no longer get stuck packaging.</b> Some clips stopped for good on "Packaging it for streaming — 1 of 3" while their picture and sound were joined into one stream. They now finish, and if packaging ever stalls the showcase stops with a reason instead of waiting forever.</li>
+<li><b>Guides on a live picture.</b> The Live window has a Guides menu: action safe (93%) and title safe (90%), broadcast and cinema crops (2.39, 2.00, 1.85, 16:9, 4:3) with both safe areas inside, and social crops (9:16, 4:5, 1:1). A crop dims the picture outside it, and the guides stay on the picture as you zoom.</li>
+<li><b>The Autonomy menu bar.</b> Asobi offers, once, to install the Autonomy menu bar app, which now holds Live and keeps the studio's apps up to date. Asobi &gt; Autonomy Menu Bar… opens it, or installs it if it isn't there yet.</li>
 </ul>
 ]]></description>
             <enclosure url="https://review.byautonomy.com/download/asobi/Asobi-1.0.24.2434.zip" length="99021600" type="application/octet-stream" sparkle:edSignature="jMOm7LgfqbD98jwmn13xrF2OXaN9T3ZILeLMFS7WVLuTRbqgfdqi3TBFf8GjeV+WUKEcc89O5cx8grkbUBY1AQ=="/>
@@ -99,35 +128,6 @@ h2 { font-size: 15px; margin: 0 0 8px; } ul { margin: 4px 0 10px; padding-left: 
                 <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2363-2325.delta" sparkle:deltaFrom="2325" length="5352494" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JUSi38FyYz0S45yTogvgqKCkaeBJ7UqrZtwqyCpetTqkIW4MSVGU171QtUiwB6Vw8z0/pkrfdVPnosIRYLSYDg=="/>
                 <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2363-2318.delta" sparkle:deltaFrom="2318" length="5348414" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ROQbvzOame8TDaa3lWqQPtoIVA7JjEE2qliJrzTwNpZjmB12MYLfX/DPlKhwC6VCZns1xdq5FA7QoOAB1D7iDg=="/>
                 <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2363-2315.delta" sparkle:deltaFrom="2315" length="5534586" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kQ9lP0BZheOFaEDfZgUpNtYMCTpW9VyrjYnKtfc/ZUw8NnyqaAhaLVCX527SoPjZm1X+ofT0HIybkWnGIVVdCQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.22</title>
-            <pubDate>Wed, 25 Nov 2026 09:57:27 -0800</pubDate>
-            <sparkle:version>2357</sparkle:version>
-            <sparkle:shortVersionString>1.0.22</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<style>
-:root { color-scheme: light dark; }
-body { font-family: -apple-system, 'Helvetica Neue', sans-serif; font-size: 13px; color: #1a1a1a; margin: 12px; }
-@media (prefers-color-scheme: dark) { body { color: #e6e6e6; } }
-h2 { font-size: 15px; margin: 0 0 8px; } ul { margin: 4px 0 10px; padding-left: 20px; } li { margin-bottom: 3px; }
-</style>
-<h2>Asobi 1.0.22 (build 2357)</h2>
-<ul>
-<li><b>Live links with a passphrase.</b> When a live link needs a passphrase, Asobi asks for it as the link opens. The words come from whoever sent the link.</li>
-<li><b>Paste the whole invitation.</b> File &rsaquo; Open Live Link&hellip; now finds the live link inside whatever you paste, including a whole invitation from Asobi Live, and fills in just the link when one is on the clipboard.</li>
-<li><b>Asobi Live, updated.</b> File &rsaquo; Download Asobi Live&hellip; now gets a version with its own window: it checks every step before Go Live, shows what viewers see, warns when the picture goes black, keeps recent links with their passphrases, and updates itself.</li>
-</ul>
-]]></description>
-            <enclosure url="https://review.byautonomy.com/download/asobi/Asobi-1.0.22.2357.zip" length="99049295" type="application/octet-stream" sparkle:edSignature="KRQ8aLypoFQhCBmLDrptbADmZ2NX4aWiCFP9JTt/uXE/+zzF/j6hjHjI83FWMOZMQ9Al6OHpUSeCwJq2EbSjCA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2357-2340.delta" sparkle:deltaFrom="2340" length="1986214" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="MQs1GB1LU6gPoqqFDZvYjzOg6bDYyDDz9eIV2STp2w0xrydEwnvIWuyaSfmDi24hjY/kXXmsUBL5O225mKUkCA=="/>
-                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2357-2325.delta" sparkle:deltaFrom="2325" length="3272402" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="onJrTIs7748YUS2FzrTOF4WvrdAT0A3Q3i1W00rX/W+IOrfwjJsgXveco2utN1Bs3X4mlrg2byubnX1HTyeDDw=="/>
-                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2357-2318.delta" sparkle:deltaFrom="2318" length="3281970" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UXvDoU4L7NvNRD2rXdRftWvVUSmtIgdUaraw9ABV9t0RSY/eEPWzUTDGMEz4+WJk4kFkYgK2SrMolQV5o3pCDw=="/>
-                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2357-2315.delta" sparkle:deltaFrom="2315" length="3481730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="lGbc3Bi2s8bFImI58P3CEahSQlg/bg6bpfegkQqXAv8QDS3UTN1Sqs4P6Icjw3sIiXRgsul+f5CAntHTS4SjCw=="/>
-                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2357-2307.delta" sparkle:deltaFrom="2307" length="3488478" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BcsHoNUp4JzNXvGl6a9SHxkobAkJFNDqXJZCrgEa20Tl6K0GD5IwC4ZoE24Fk5Hf35QESICXJE5HghB/6U3FDA=="/>
             </sparkle:deltas>
         </item>
     </channel>

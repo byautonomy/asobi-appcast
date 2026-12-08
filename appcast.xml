@@ -3,10 +3,10 @@
     <channel>
         <title>Asobi</title>
         <item>
-            <title>1.0.29</title>
-            <pubDate>Mon, 07 Dec 2026 18:01:26 -0800</pubDate>
-            <sparkle:version>2457</sparkle:version>
-            <sparkle:shortVersionString>1.0.29</sparkle:shortVersionString>
+            <title>1.0.30</title>
+            <pubDate>Tue, 08 Dec 2026 15:21:40 -0800</pubDate>
+            <sparkle:version>2463</sparkle:version>
+            <sparkle:shortVersionString>1.0.30</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<meta charset="utf-8">
@@ -20,13 +20,17 @@ h3 { font-size: 13px; margin: 14px 0 4px; }
 .earlier { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #777; margin: 18px 0 2px; }
 hr { border: 0; border-top: 1px solid #ddd; margin: 16px 0 0; }
 </style>
-<h2>Asobi 1.0.29 (build 2457) <span class="when">Dec 7, 2026</span></h2>
+<h2>Asobi 1.0.30 (build 2463) <span class="when">Dec 8, 2026</span></h2>
+<ul>
+<li><b>App icon.</b> The icon now fills its space in the Dock, Finder and app lists, the way the studio's other apps do, instead of sitting shrunk inside a grey tile.</li>
+</ul>
+<hr>
+<div class="earlier">Earlier updates</div>
+<h3>1.0.29 (build 2457) <span class="when">Dec 7, 2026</span></h3>
 <ul>
 <li><b>Remove a cut from the playlist.</b> Right-click a cut's header and choose Remove from Playlist to take out all its shots in one step; Edit &gt; Undo brings them back. Right-click selected shots to remove just those. The files stay where they are.</li>
 <li><b>Report a Problem after a Frame.io sign-in.</b> If Adobe refused a sign-in and its page never came back, Send report stayed dimmed. Opening Report a Problem now closes the waiting sign-in.</li>
 </ul>
-<hr>
-<div class="earlier">Earlier updates</div>
 <h3>1.0.28 (build 2453) <span class="when">Dec 3, 2026</span></h3>
 <ul>
 <li><b>Sign In to Kitsu.</b> Review &gt; Kitsu &gt; Sign In to Kitsu… opens a sign-in sheet: email, password, and your two-factor code when Kitsu asks for it. Signed in, the menu shows your name and Sign Out of Kitsu.</li>
@@ -55,11 +59,33 @@ hr { border: 0; border-top: 1px solid #ddd; margin: 16px 0 0; }
 <ul>
 <li><b>A new icon.</b> Asobi now wears the Autonomy family's icon: the studio's halftone collage in Asobi's blue, with the same white figure. The iPhone app and the web page follow.</li>
 </ul>
-<h3>1.0.22 (build 2357) <span class="when">Nov 25, 2026</span></h3>
+]]></description>
+            <enclosure url="https://review.byautonomy.com/download/asobi/Asobi-1.0.30.2463.zip" length="106418687" type="application/octet-stream" sparkle:edSignature="m8m/1Vxlpqz1iOtBvXMGaHB8n/B9aSo6c1K8ZeAVDX25ImiRWIJwSjqMO0nPi3QdDTNTIBhJzVeiuhjjsn3gAQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2463-2457.delta" sparkle:deltaFrom="2457" length="5328206" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="i67FJ35x5KrJfF1EFdAvpPtio3ipyqhf1kRz9rVCED1U4cL5XdVhaXPONM8EP1sV9OG/2dVNOy6NEMdIDETJCw=="/>
+                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2463-2453.delta" sparkle:deltaFrom="2453" length="5872142" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kPEk2SZZE00gcFTjwTDQnZhd0qFwdDVA2LnvGJzhiqO3PTgJRBJleHeE304xuzCKmm9MeWVXM1IZlH+Q0XF5Aw=="/>
+                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2463-2450.delta" sparkle:deltaFrom="2450" length="7043446" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+SEmS3uFle0twsU58ar2tECZIz9YdDy+7yIWFFe5Xjax29BnSUjhBpPEL9uFMh06EJkmzGvNJYiky77i0RhPAg=="/>
+                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2463-2446.delta" sparkle:deltaFrom="2446" length="8430782" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tzdDvevB/hFBg+WSWAsIgysBgyfpPnRq+YV+aasfLlgs4vg9YGK7QJVWOKnzLwgsXnQj9TGXBRPQ0+Blx8HnAw=="/>
+                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2463-2443.delta" sparkle:deltaFrom="2443" length="8533454" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vclFacVhdT+dyBbQ0wKW5YAJ8hromygJkZ3/SEvf2+EgtSfF7aaMS3niObYXm3W/NBk2e3qMmmABarGYKtrxBw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.0.29</title>
+            <pubDate>Mon, 07 Dec 2026 18:01:26 -0800</pubDate>
+            <sparkle:version>2457</sparkle:version>
+            <sparkle:shortVersionString>1.0.29</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<style>
+:root { color-scheme: light dark; }
+body { font-family: -apple-system, 'Helvetica Neue', sans-serif; font-size: 13px; color: #1a1a1a; margin: 12px; }
+@media (prefers-color-scheme: dark) { body { color: #e6e6e6; } }
+h2 { font-size: 15px; margin: 0 0 8px; } ul { margin: 4px 0 10px; padding-left: 20px; } li { margin-bottom: 3px; }
+</style>
+<h2>Asobi 1.0.29 (build 2457)</h2>
 <ul>
-<li><b>Live links with a passphrase.</b> When a live link needs a passphrase, Asobi asks for it as the link opens. The words come from whoever sent the link.</li>
-<li><b>Paste the whole invitation.</b> File &rsaquo; Open Live Link&hellip; now finds the live link inside whatever you paste, including a whole invitation from Asobi Live, and fills in just the link when one is on the clipboard.</li>
-<li><b>Asobi Live, updated.</b> File &rsaquo; Download Asobi Live&hellip; now gets a version with its own window: it checks every step before Go Live, shows what viewers see, warns when the picture goes black, keeps recent links with their passphrases, and updates itself.</li>
+<li><b>Remove a cut from the playlist.</b> Right-click a cut's header and choose Remove from Playlist to take out all its shots in one step; Edit &gt; Undo brings them back. Right-click selected shots to remove just those. The files stay where they are.</li>
+<li><b>Report a Problem after a Frame.io sign-in.</b> If Adobe refused a sign-in and its page never came back, Send report stayed dimmed. Opening Report a Problem now closes the waiting sign-in.</li>
 </ul>
 ]]></description>
             <enclosure url="https://review.byautonomy.com/download/asobi/Asobi-1.0.29.2457.zip" length="99064778" type="application/octet-stream" sparkle:edSignature="K2cFNxcK/OIXOqTkVngmkoS0sR7/bUhll6jTRrLJdZQqeSfYK6nY8IFijhJxAhBENSvBg1sNB1nLAATliRd1BQ=="/>
@@ -96,34 +122,6 @@ h2 { font-size: 15px; margin: 0 0 8px; } ul { margin: 4px 0 10px; padding-left: 
                 <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2453-2443.delta" sparkle:deltaFrom="2443" length="4078862" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="idgGujHHdCy03LKZSH0EetTVtePiV4J9PyDpsdNNfy/hSd1fwBJEhBV+q6+P6cwEHyUoYu/OHMtbVvHrOa9eAg=="/>
                 <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2453-2434.delta" sparkle:deltaFrom="2434" length="4158310" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="syfGsjKzr9sCGxgR3gPfSrUl9FjqOx2r13uOztYRPJchFGo2zojx3hbQR0uNlrJt1iy+oKoq63cT/EhV13QDBw=="/>
                 <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2453-2363.delta" sparkle:deltaFrom="2363" length="4477606" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DkverEUPMJkKaP2BCaaQG8bpbKht3Z/QWTqGAj5NXkbewEO0zg+H65HbKttU6RUaQZWiyUmF8RYTix63hvAJDQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.27</title>
-            <pubDate>Thu, 03 Dec 2026 09:56:29 -0800</pubDate>
-            <sparkle:version>2450</sparkle:version>
-            <sparkle:shortVersionString>1.0.27</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<style>
-:root { color-scheme: light dark; }
-body { font-family: -apple-system, 'Helvetica Neue', sans-serif; font-size: 13px; color: #1a1a1a; margin: 12px; }
-@media (prefers-color-scheme: dark) { body { color: #e6e6e6; } }
-h2 { font-size: 15px; margin: 0 0 8px; } ul { margin: 4px 0 10px; padding-left: 20px; } li { margin-bottom: 3px; }
-</style>
-<h2>Asobi 1.0.27 (build 2450)</h2>
-<ul>
-<li><b>Kitsu two-factor sign-in.</b> If your Kitsu account uses an authenticator app, type its code when Asobi asks for it. Asobi tells you when Kitsu wants a code, when a code didn't work, and when your account needs two-factor set up in Kitsu first.</li>
-<li><b>Fewer sign-ins.</b> Your Kitsu sign-in renews itself, so Asobi asks for your password and code about every two weeks instead of every week.</li>
-</ul>
-]]></description>
-            <enclosure url="https://review.byautonomy.com/download/asobi/Asobi-1.0.27.2450.zip" length="99032719" type="application/octet-stream" sparkle:edSignature="XYC7vc82IlCqm/+3pTIQhE2/r+yxZtccrR3c05V6gFWSckYBwdD0nla22C3EtAsbba39vhKuOgNOB+YY/4OtAg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2450-2446.delta" sparkle:deltaFrom="2446" length="2912986" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xl4miF833PQKIuTulm60Ib7iyyZ2MEHKRAofkvZ98fSpMCbHiiRBCkhHmW70EIA3rU553oMPV1c7ErQh9No5Bw=="/>
-                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2450-2443.delta" sparkle:deltaFrom="2443" length="3339758" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+6rFwpf0AGtKMuF9cZ5BeJTzeJOq2G+J/1Mq9wjiyO1BrZumHLS/0N+bklDSh9NrGdOAh3WKKgqXPmIBEhuzDA=="/>
-                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2450-2434.delta" sparkle:deltaFrom="2434" length="3609022" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="sq92IbRftDy35+ax5XVlA69UcQLx7u9SBHA7Xtn9xXHR/kwmETBZlDjmry1hQU5lRPEgm5s/etPVTXEkLnMdDQ=="/>
-                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2450-2363.delta" sparkle:deltaFrom="2363" length="4002086" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hbC8mgkmXJ71xYXiSfgP2RVPeB8gtkfzth7U13VYCPQFUQV20ebT9nhD8YvRCZqQIAEg0ra++GAgef9AbJz8BA=="/>
-                <enclosure url="https://review.byautonomy.com/download/asobi/Asobi2450-2357.delta" sparkle:deltaFrom="2357" length="6067578" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AGpi9tiIqAy+piX3vSd0QRRhZfDOVCd0BAJf83MTOp383odr4tcL4GAKEVRsPiZlZTyj83JoLTUy8pOvZwdNBA=="/>
             </sparkle:deltas>
         </item>
     </channel>

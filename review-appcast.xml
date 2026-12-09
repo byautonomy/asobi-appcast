@@ -3,10 +3,10 @@
     <channel>
         <title>Asobi Review</title>
         <item>
-            <title>1.0.31</title>
-            <pubDate>Wed, 09 Dec 2026 10:18:52 -0800</pubDate>
-            <sparkle:version>2466</sparkle:version>
-            <sparkle:shortVersionString>1.0.31</sparkle:shortVersionString>
+            <title>1.0.32</title>
+            <pubDate>Wed, 09 Dec 2026 10:56:42 -0800</pubDate>
+            <sparkle:version>2471</sparkle:version>
+            <sparkle:shortVersionString>1.0.32</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<meta charset="utf-8">
@@ -20,12 +20,18 @@ h3 { font-size: 13px; margin: 14px 0 4px; }
 .earlier { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #777; margin: 18px 0 2px; }
 hr { border: 0; border-top: 1px solid #ddd; margin: 16px 0 0; }
 </style>
-<h2>Asobi Review 1.0.31 (build 2466) <span class="when">Dec 9, 2026</span></h2>
+<h2>Asobi Review 1.0.32 (build 2471) <span class="when">Dec 9, 2026</span></h2>
 <ul>
-<li><b>Showcase says when it didn't start.</b> A showcase that stopped before Preparing the picture used to show Starting… for ever. The Showcase window now says Didn't start, why, and to end the showcase and make it again.</li>
+<li><b>Pair by Shot.</b> Right-click the playlist and choose Pair by Shot… to pair each comp with its matte pass (or any two kinds of clip) by shot name, from the playlist or from a folder of shots and a folder of mattes. You see every pair before anything changes.</li>
+<li><b>Pair Report.</b> Lists where a pair's clips differ in length, frame rate or first frame. Save Report… writes a spreadsheet with both clips' resolution, frame rate, frame range, timecode and path.</li>
+<li><b>Compare movies in any blend.</b> The compare movie export now offers Wipe, Difference, B Over A and B Add A, as well as Side by Side and Top / Bottom. A whole-session export shows each pair the way it was set up.</li>
 </ul>
 <hr>
 <div class="earlier">Earlier updates</div>
+<h3>1.0.31 (build 2466) <span class="when">Dec 9, 2026</span></h3>
+<ul>
+<li><b>Showcase says when it didn't start.</b> A showcase that stopped before Preparing the picture used to show Starting… for ever. The Showcase window now says Didn't start, why, and to end the showcase and make it again.</li>
+</ul>
 <h3>1.0.30 (build 2463) <span class="when">Dec 8, 2026</span></h3>
 <ul>
 <li><b>App icon.</b> The icon now fills its space in the Dock, Finder and app lists, the way the studio's other apps do, instead of sitting shrunk inside a grey tile.</li>
@@ -53,9 +59,32 @@ hr { border: 0; border-top: 1px solid #ddd; margin: 16px 0 0; }
 <li><b>A steadier Live window.</b> Going from Live to Paused, or to Connecting, no longer shifts the buttons along the bar.</li>
 <li><b>Kitsu over HTTPS.</b> Asobi always reaches the studio's Kitsu over HTTPS, so your sign-in and uploads are encrypted. An older http:// address in Settings is upgraded for you.</li>
 </ul>
-<h3>1.0.24 (build 2434) <span class="when">Dec 1, 2026</span></h3>
+]]></description>
+            <enclosure url="https://review.byautonomy.com/download/review/AsobiReview-1.0.32.2471.zip" length="84447899" type="application/octet-stream" sparkle:edSignature="qkbHNNlnnsJPE4cYDnFUXkw6JqH70MCY+y24v0ebRRTysITBmLJtO0rHyip6U2ha6hZxx3lwnefcXk6XLs+aAw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2471-2466.delta" sparkle:deltaFrom="2466" length="3091690" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="q+KRd8Kj3XTZcKgyY9fRE1Q8IHaxAKYfvFKy2++rk0dUE/aTMFYVx5Rsl1b4aTViphOOm6kUniOgnD3GN8FaBQ=="/>
+                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2471-2463.delta" sparkle:deltaFrom="2463" length="3110670" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hBSMrAWFG49G+6jC2bb9UezEJTJ5COLkI8i4Mzyc2os2YPu/If6OOldH+9S6e1VelCFuOu0qaOJPDC9N9CMyDw=="/>
+                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2471-2457.delta" sparkle:deltaFrom="2457" length="7444342" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hYi8Nx4I0Q0as+SsczOI77wnWVJot6btsOB8v0TKNCdN56vijWhOU2vpzzLtm/x+THh5RJfq3LGjTvmlEWKoCA=="/>
+                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2471-2453.delta" sparkle:deltaFrom="2453" length="7445242" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Po47/zLYRr3oaOuSI5IjJd0sgyXgu3nf87FmnzHB1zPNG2JrUxBy0wyRxFhhkCNX2gyqucY7vo/bcdKPUm4cAg=="/>
+                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2471-2450.delta" sparkle:deltaFrom="2450" length="7906874" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Del1Hy3Eb+TvsrRpuOPnTeeviahHuciXrBT/zaZ+J3/+gvZobKTnhV60lJgJMxfwB+0INPixXOGVsFjL71EaDw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.0.31</title>
+            <pubDate>Wed, 09 Dec 2026 10:18:52 -0800</pubDate>
+            <sparkle:version>2466</sparkle:version>
+            <sparkle:shortVersionString>1.0.31</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<style>
+:root { color-scheme: light dark; }
+body { font-family: -apple-system, 'Helvetica Neue', sans-serif; font-size: 13px; color: #1a1a1a; margin: 12px; }
+@media (prefers-color-scheme: dark) { body { color: #e6e6e6; } }
+h2 { font-size: 15px; margin: 0 0 8px; } ul { margin: 4px 0 10px; padding-left: 20px; } li { margin-bottom: 3px; }
+</style>
+<h2>Asobi Review 1.0.31 (build 2466)</h2>
 <ul>
-<li><b>Guides on a live picture.</b> The Live window has a Guides menu: action safe (93%) and title safe (90%), broadcast and cinema crops (2.39, 2.00, 1.85, 16:9, 4:3) with both safe areas inside, and social crops (9:16, 4:5, 1:1). A crop dims the picture outside it, and the guides stay on the picture as you zoom.</li>
+<li><b>Showcase says when it didn't start.</b> A showcase that stopped before Preparing the picture used to show Starting… for ever. The Showcase window now says Didn't start, why, and to end the showcase and make it again.</li>
 </ul>
 ]]></description>
             <enclosure url="https://review.byautonomy.com/download/review/AsobiReview-1.0.31.2466.zip" length="84324521" type="application/octet-stream" sparkle:edSignature="SJ3JUz7y8i0RUhHb6+AXV3KoZLvEqIOwtxZK4+cqCkTpy5c7BfPqZNx8PSv7I7OyCURasbVw9Q9Q0xFCUG7lBg=="/>
@@ -92,34 +121,6 @@ h2 { font-size: 15px; margin: 0 0 8px; } ul { margin: 4px 0 10px; padding-left: 
                 <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2463-2450.delta" sparkle:deltaFrom="2450" length="7048758" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="c1Fzi/DT7v9LP9OJjyIcPLmuLFRgOa4wxJFV2UxrVAnTSO4oNpMvlN08FSkFfZiZViFKpRkIufeVf75kpkAZAg=="/>
                 <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2463-2446.delta" sparkle:deltaFrom="2446" length="8424350" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="B8XguiTIm3iOMZsTLuAJLNnD/rsW2KIvoLrmeHyKyThiWiX/n6Z+dXq23VuHeI39UjH8bZ6kg/lpp+IpvfabDQ=="/>
                 <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2463-2443.delta" sparkle:deltaFrom="2443" length="8524082" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RNLiFRGqILx0VHnujgxJ3nl3P1sJH1KV4XRKnvRzJRiIZDyRy8Ihnr2U6WSqckTpknLVXdMnnz1K9ysVQexMDw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.29</title>
-            <pubDate>Mon, 07 Dec 2026 18:04:44 -0800</pubDate>
-            <sparkle:version>2457</sparkle:version>
-            <sparkle:shortVersionString>1.0.29</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<style>
-:root { color-scheme: light dark; }
-body { font-family: -apple-system, 'Helvetica Neue', sans-serif; font-size: 13px; color: #1a1a1a; margin: 12px; }
-@media (prefers-color-scheme: dark) { body { color: #e6e6e6; } }
-h2 { font-size: 15px; margin: 0 0 8px; } ul { margin: 4px 0 10px; padding-left: 20px; } li { margin-bottom: 3px; }
-</style>
-<h2>Asobi Review 1.0.29 (build 2457)</h2>
-<ul>
-<li><b>Remove a cut from the playlist.</b> Right-click a cut's header and choose Remove from Playlist to take out all its shots in one step; Edit &gt; Undo brings them back. Right-click selected shots to remove just those. The files stay where they are.</li>
-<li><b>Report a Problem after a Frame.io sign-in.</b> If Adobe refused a sign-in and its page never came back, Send report stayed dimmed. Opening Report a Problem now closes the waiting sign-in.</li>
-</ul>
-]]></description>
-            <enclosure url="https://review.byautonomy.com/download/review/AsobiReview-1.0.29.2457.zip" length="76971680" type="application/octet-stream" sparkle:edSignature="GJ2qdaD8lxXUf+MxqybraeWCFdLsuwrAuz6H5uEOZfb4HBt/GpEGuDKG81ZhKv2hKNy1tlOYPjiRUBcltz5CDg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2457-2453.delta" sparkle:deltaFrom="2453" length="1427166" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1iQMpXgOvyJC6iv+Wn/Nl1lfUObW9dq6EybogfarQ50BeYnkWliSd79DhDZ2F/0jksBS421s9gd+DPgxFMQpBA=="/>
-                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2457-2450.delta" sparkle:deltaFrom="2450" length="2761562" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BKXKQlvLJSnR+K0A9s6P89WmqvTRQzJhHc5YzYxOV/BRvWrQvsihsno+tUf3f5A9qLG7qTaLHEdPM0xqMslEBA=="/>
-                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2457-2446.delta" sparkle:deltaFrom="2446" length="4143730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9HXxncY1KQsL3e4Ai+ohYXqCsmNATry8lgwwE6BboCJlA/SxIr+0hRqoKSnYAWCaKures0Z/YXf7zSs95WR/Ag=="/>
-                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2457-2443.delta" sparkle:deltaFrom="2443" length="4251462" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5xqA4jjIo/YF8ZMGjw+ZAVurQK5Kqn2BlyB7VFxIRFwzpBAMeZHGz8KmSFrlgLt/Cpi+6Ad0PQkmov/fIdN1Ag=="/>
-                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2457-2434.delta" sparkle:deltaFrom="2434" length="4320626" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LCHvCAgGFJa70/6/hfPIKdPeRzat4LXO986KLrn0knYsSHxjgT8r2sVyV1oG9vPveEM43JmIo0OqKJ7kUkvKAw=="/>
             </sparkle:deltas>
         </item>
     </channel>

@@ -3,10 +3,10 @@
     <channel>
         <title>Asobi Review</title>
         <item>
-            <title>1.0.34</title>
-            <pubDate>Wed, 09 Dec 2026 12:40:48 -0800</pubDate>
-            <sparkle:version>2478</sparkle:version>
-            <sparkle:shortVersionString>1.0.34</sparkle:shortVersionString>
+            <title>1.0.35</title>
+            <pubDate>Wed, 09 Dec 2026 13:55:15 -0800</pubDate>
+            <sparkle:version>2482</sparkle:version>
+            <sparkle:shortVersionString>1.0.35</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<meta charset="utf-8">
@@ -20,14 +20,19 @@ h3 { font-size: 13px; margin: 14px 0 4px; }
 .earlier { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #777; margin: 18px 0 2px; }
 hr { border: 0; border-top: 1px solid #ddd; margin: 16px 0 0; }
 </style>
-<h2>Asobi Review 1.0.34 (build 2478) <span class="when">Dec 9, 2026</span></h2>
+<h2>Asobi Review 1.0.35 (build 2482) <span class="when">Dec 9, 2026</span></h2>
+<ul>
+<li><b>Exports can be stopped.</b> Click the stop button beside the progress bar at the top of the window. The half-written movie is removed.</li>
+<li><b>Faster compare movies and session reels.</b> Movies are read straight through, and A and B decode at the same time. A ProRes comp against a PNG matte exports about 2.5 times as fast.</li>
+</ul>
+<hr>
+<div class="earlier">Earlier updates</div>
+<h3>1.0.34 (build 2478) <span class="when">Dec 9, 2026</span></h3>
 <ul>
 <li><b>Side-by-Side Movie is now Compare Movie.</b> File ▸ Export Movie ▸ Compare Movie… exports side by side, stacked, or blended (Wipe, Difference, B Over A, B Add A). For every pair at once, set Export to Whole session.</li>
 <li><b>A 720 size</b> in the Compare Movie dialog. On UHD material, 33% is 720.</li>
 <li><b>Pair by Shot</b> now gives every repeated matte name its own row, including the last shot's.</li>
 </ul>
-<hr>
-<div class="earlier">Earlier updates</div>
 <h3>1.0.33 (build 2475) <span class="when">Dec 9, 2026</span></h3>
 <ul>
 <li><b>Pair by Shot finds the shot in folder names.</b> A matte named only pass1 inside a shot's folder (HL1_010/pass1) now pairs with that shot's comp. Every pass gets its own pair, and you can choose several folders on each side. Only clips that pair are added to the playlist.</li>
@@ -55,10 +60,34 @@ hr { border: 0; border-top: 1px solid #ddd; margin: 16px 0 0; }
 <ul>
 <li><b>Sign In to Kitsu.</b> Review &gt; Kitsu &gt; Sign In to Kitsu… opens a sign-in sheet: email, password, and your two-factor code when Kitsu asks for it. Signed in, the menu shows your name and Sign Out of Kitsu.</li>
 </ul>
-<h3>1.0.27 (build 2450) <span class="when">Dec 3, 2026</span></h3>
+]]></description>
+            <enclosure url="https://review.byautonomy.com/download/review/AsobiReview-1.0.35.2482.zip" length="84502918" type="application/octet-stream" sparkle:edSignature="3TpTU0ozTRYWNM1XSLC3lQcA2gdgu3ng156n5sNVSCBL2MSMemsOPJJIOwpynvuGkINl32FcARN+Y//4/9/8Cw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2482-2478.delta" sparkle:deltaFrom="2478" length="3003122" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="b5iXa5nynQpDLnAiki6iLwHs8TVuPCWEDX+G+LnNWdeto0XOjpg+0XzRbX8Z6BcF+P6Hn1ip9aRNuaAR9whVDg=="/>
+                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2482-2475.delta" sparkle:deltaFrom="2475" length="3198034" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="f8411m3mriMHAlZnG08WbrP+JQlsdj7e5o5Hy3GjVXeucyJzw6jQrgkwoVKMq219T6FQh/RXCeYnXs19BnMCCA=="/>
+                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2482-2471.delta" sparkle:deltaFrom="2471" length="3345210" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="07HkZNlhrSBIZ0NiBK/rg4+V3xV+Av6SI7enpdhcDZkRfn5B3FCZ0Oh2ujbzZ0hqNIRR3NTabvaOjwO8OEPmCA=="/>
+                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2482-2466.delta" sparkle:deltaFrom="2466" length="3684866" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UwmEvI2HwHutkpzjkkt+r0Qmcwoz7Wl+y/ygvGcufvrGEVL9hLsW9bw028VmSlxHv7rfZjKsND9VVJtUCFEVAw=="/>
+                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2482-2463.delta" sparkle:deltaFrom="2463" length="3721054" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AjGr3vuJqMSQxOCEm4CTXD/YtxcfVbHnUMvEylvJWD8gpxN/LBeEK4b/7Y95dAosZ2x047suQv9Dbus1sSg9Dg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.0.34</title>
+            <pubDate>Wed, 09 Dec 2026 12:40:48 -0800</pubDate>
+            <sparkle:version>2478</sparkle:version>
+            <sparkle:shortVersionString>1.0.34</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<style>
+:root { color-scheme: light dark; }
+body { font-family: -apple-system, 'Helvetica Neue', sans-serif; font-size: 13px; color: #1a1a1a; margin: 12px; }
+@media (prefers-color-scheme: dark) { body { color: #e6e6e6; } }
+h2 { font-size: 15px; margin: 0 0 8px; } ul { margin: 4px 0 10px; padding-left: 20px; } li { margin-bottom: 3px; }
+</style>
+<h2>Asobi Review 1.0.34 (build 2478)</h2>
 <ul>
-<li><b>Kitsu two-factor sign-in.</b> If your Kitsu account uses an authenticator app, type its code when Asobi asks for it. Asobi tells you when Kitsu wants a code, when a code didn't work, and when your account needs two-factor set up in Kitsu first.</li>
-<li><b>Fewer sign-ins.</b> Your Kitsu sign-in renews itself, so Asobi asks for your password and code about every two weeks instead of every week.</li>
+<li><b>Side-by-Side Movie is now Compare Movie.</b> File ▸ Export Movie ▸ Compare Movie… exports side by side, stacked, or blended (Wipe, Difference, B Over A, B Add A). For every pair at once, set Export to Whole session.</li>
+<li><b>A 720 size</b> in the Compare Movie dialog. On UHD material, 33% is 720.</li>
+<li><b>Pair by Shot</b> now gives every repeated matte name its own row, including the last shot's.</li>
 </ul>
 ]]></description>
             <enclosure url="https://review.byautonomy.com/download/review/AsobiReview-1.0.34.2478.zip" length="84453386" type="application/octet-stream" sparkle:edSignature="ixt+Cg9EDsbsVqt7ANwi1Y2yJye1BIR2zVrWcZqxWJ5GXCs3jfmT33jldOLmx1kRp49qAS0MqxZd6xJH0QVZDw=="/>
@@ -95,35 +124,6 @@ h2 { font-size: 15px; margin: 0 0 8px; } ul { margin: 4px 0 10px; padding-left: 
                 <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2475-2463.delta" sparkle:deltaFrom="2463" length="3079906" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4508jkiw+RR+B7XOS1duaUhZjeAu87Yry5FESROuncHYG681xjomQswBDo+b7GF8zoTV1cLylrWV9JxbfMNKDg=="/>
                 <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2475-2457.delta" sparkle:deltaFrom="2457" length="7419542" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hpcSTfbtlxkXOzVY2tUT6865PIIvxQXNwBWJa/CgXKJlw7zNjTzaIDcE6NqVNkamcB6tIootq3bTWKTXkHx4Bg=="/>
                 <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2475-2453.delta" sparkle:deltaFrom="2453" length="7438278" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="V0JbGSfv38x+xhzKtPQVaYaChy+OXP4eJfwPHRV75XoPctJNRjgTqtx/S832JjiFDXbj2tGbHrEiuX9RsYjnDw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.32</title>
-            <pubDate>Wed, 09 Dec 2026 10:56:42 -0800</pubDate>
-            <sparkle:version>2471</sparkle:version>
-            <sparkle:shortVersionString>1.0.32</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<style>
-:root { color-scheme: light dark; }
-body { font-family: -apple-system, 'Helvetica Neue', sans-serif; font-size: 13px; color: #1a1a1a; margin: 12px; }
-@media (prefers-color-scheme: dark) { body { color: #e6e6e6; } }
-h2 { font-size: 15px; margin: 0 0 8px; } ul { margin: 4px 0 10px; padding-left: 20px; } li { margin-bottom: 3px; }
-</style>
-<h2>Asobi Review 1.0.32 (build 2471)</h2>
-<ul>
-<li><b>Pair by Shot.</b> Right-click the playlist and choose Pair by Shot… to pair each comp with its matte pass (or any two kinds of clip) by shot name, from the playlist or from a folder of shots and a folder of mattes. You see every pair before anything changes.</li>
-<li><b>Pair Report.</b> Lists where a pair's clips differ in length, frame rate or first frame. Save Report… writes a spreadsheet with both clips' resolution, frame rate, frame range, timecode and path.</li>
-<li><b>Compare movies in any blend.</b> The compare movie export now offers Wipe, Difference, B Over A and B Add A, as well as Side by Side and Top / Bottom. A whole-session export shows each pair the way it was set up.</li>
-</ul>
-]]></description>
-            <enclosure url="https://review.byautonomy.com/download/review/AsobiReview-1.0.32.2471.zip" length="84447899" type="application/octet-stream" sparkle:edSignature="qkbHNNlnnsJPE4cYDnFUXkw6JqH70MCY+y24v0ebRRTysITBmLJtO0rHyip6U2ha6hZxx3lwnefcXk6XLs+aAw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2471-2466.delta" sparkle:deltaFrom="2466" length="3091690" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="q+KRd8Kj3XTZcKgyY9fRE1Q8IHaxAKYfvFKy2++rk0dUE/aTMFYVx5Rsl1b4aTViphOOm6kUniOgnD3GN8FaBQ=="/>
-                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2471-2463.delta" sparkle:deltaFrom="2463" length="3110670" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hBSMrAWFG49G+6jC2bb9UezEJTJ5COLkI8i4Mzyc2os2YPu/If6OOldH+9S6e1VelCFuOu0qaOJPDC9N9CMyDw=="/>
-                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2471-2457.delta" sparkle:deltaFrom="2457" length="7444342" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hYi8Nx4I0Q0as+SsczOI77wnWVJot6btsOB8v0TKNCdN56vijWhOU2vpzzLtm/x+THh5RJfq3LGjTvmlEWKoCA=="/>
-                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2471-2453.delta" sparkle:deltaFrom="2453" length="7445242" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Po47/zLYRr3oaOuSI5IjJd0sgyXgu3nf87FmnzHB1zPNG2JrUxBy0wyRxFhhkCNX2gyqucY7vo/bcdKPUm4cAg=="/>
-                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2471-2450.delta" sparkle:deltaFrom="2450" length="7906874" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Del1Hy3Eb+TvsrRpuOPnTeeviahHuciXrBT/zaZ+J3/+gvZobKTnhV60lJgJMxfwB+0INPixXOGVsFjL71EaDw=="/>
             </sparkle:deltas>
         </item>
     </channel>

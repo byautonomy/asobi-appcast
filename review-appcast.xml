@@ -3,10 +3,10 @@
     <channel>
         <title>Asobi Review</title>
         <item>
-            <title>1.0.36</title>
-            <pubDate>Fri, 18 Dec 2026 08:01:30 +1100</pubDate>
-            <sparkle:version>2498</sparkle:version>
-            <sparkle:shortVersionString>1.0.36</sparkle:shortVersionString>
+            <title>1.0.37</title>
+            <pubDate>Sat, 26 Dec 2026 18:04:38 -0800</pubDate>
+            <sparkle:version>2522</sparkle:version>
+            <sparkle:shortVersionString>1.0.37</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<meta charset="utf-8">
@@ -20,12 +20,16 @@ h3 { font-size: 13px; margin: 14px 0 4px; }
 .earlier { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #777; margin: 18px 0 2px; }
 hr { border: 0; border-top: 1px solid #ddd; margin: 16px 0 0; }
 </style>
-<h2>Asobi Review 1.0.36 (build 2498) <span class="when">Dec 18, 2026</span></h2>
+<h2>Asobi Review 1.0.37 (build 2522) <span class="when">Dec 26, 2026</span></h2>
 <ul>
-<li><b>Frame.io comments reach Kitsu once.</b> When two people bring back the same Frame.io comments, a comment already on the shot's Compositing task isn't posted again.</li>
+<li><b>Same number as Asobi.</b> This release improves how the studio makes showcases and web links. Nothing changes in how you review.</li>
 </ul>
 <hr>
 <div class="earlier">Earlier updates</div>
+<h3>1.0.36 (build 2498) <span class="when">Dec 18, 2026</span></h3>
+<ul>
+<li><b>Frame.io comments reach Kitsu once.</b> When two people bring back the same Frame.io comments, a comment already on the shot's Compositing task isn't posted again.</li>
+</ul>
 <h3>1.0.35 (build 2482) <span class="when">Dec 9, 2026</span></h3>
 <ul>
 <li><b>Exports can be stopped.</b> Click the stop button beside the progress bar at the top of the window. The half-written movie is removed.</li>
@@ -55,10 +59,32 @@ hr { border: 0; border-top: 1px solid #ddd; margin: 16px 0 0; }
 <ul>
 <li><b>App icon.</b> The icon now fills its space in the Dock, Finder and app lists, the way the studio's other apps do, instead of sitting shrunk inside a grey tile.</li>
 </ul>
-<h3>1.0.29 (build 2457) <span class="when">Dec 7, 2026</span></h3>
+]]></description>
+            <enclosure url="https://review.byautonomy.com/download/review/AsobiReview-1.0.37.2522.zip" length="84565714" type="application/octet-stream" sparkle:edSignature="5VyFwYuwocn5UsYRnGzW4kiUPHes14feAttzhTxAtR63ZCEevmAq3D9tDq39DMhoZWujxJUPczal6VsRIp/AAw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2522-2498.delta" sparkle:deltaFrom="2498" length="3243618" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="iRJdIb15IYKDWuDqTjPO1RRDaTjC0Hr+PlG8F44rQFe0rsHVKMPmwmtnmI8VMn9ot30JioQHpTMplgiNHqbMCQ=="/>
+                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2522-2482.delta" sparkle:deltaFrom="2482" length="3240078" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jwB04iRVnGtuxWeB57b/L1WTsx4ewSLe5rnlQjvXMK3Dhr8AP7Fphep+cPzt+CuPqRsp4wuBQdOhBYx9DI2vAA=="/>
+                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2522-2478.delta" sparkle:deltaFrom="2478" length="3887638" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Rbt4Fva1oDoACGDenCuxtR22oI6QAuObtVgBCnxaMa98PLudNBurvfBXI455+lqYKhViWdEWrxONQHEpzGA0AA=="/>
+                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2522-2475.delta" sparkle:deltaFrom="2475" length="3950338" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rzQnSSYerKsH5Y2qtsDFuhocNx+Or0ASicn+cohhUNgqYDimcZ5vn41De/FRENOb/iDEfq93hE2GihwgvEnwAg=="/>
+                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2522-2471.delta" sparkle:deltaFrom="2471" length="4059546" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="aixXJH3A4m+zjnZneW5YGEVXhkDI08g4mhliYF88xVbMdz/ZgR51FDpOWiiYjs7HTlbCtvNxAS1gGPArwraRBQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.0.36</title>
+            <pubDate>Fri, 18 Dec 2026 08:01:30 +1100</pubDate>
+            <sparkle:version>2498</sparkle:version>
+            <sparkle:shortVersionString>1.0.36</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<style>
+:root { color-scheme: light dark; }
+body { font-family: -apple-system, 'Helvetica Neue', sans-serif; font-size: 13px; color: #1a1a1a; margin: 12px; }
+@media (prefers-color-scheme: dark) { body { color: #e6e6e6; } }
+h2 { font-size: 15px; margin: 0 0 8px; } ul { margin: 4px 0 10px; padding-left: 20px; } li { margin-bottom: 3px; }
+</style>
+<h2>Asobi Review 1.0.36 (build 2498)</h2>
 <ul>
-<li><b>Remove a cut from the playlist.</b> Right-click a cut's header and choose Remove from Playlist to take out all its shots in one step; Edit &gt; Undo brings them back. Right-click selected shots to remove just those. The files stay where they are.</li>
-<li><b>Report a Problem after a Frame.io sign-in.</b> If Adobe refused a sign-in and its page never came back, Send report stayed dimmed. Opening Report a Problem now closes the waiting sign-in.</li>
+<li><b>Frame.io comments reach Kitsu once.</b> When two people bring back the same Frame.io comments, a comment already on the shot's Compositing task isn't posted again.</li>
 </ul>
 ]]></description>
             <enclosure url="https://review.byautonomy.com/download/review/AsobiReview-1.0.36.2498.zip" length="84502921" type="application/octet-stream" sparkle:edSignature="HKF/KV1P/DHSvGLT0h6H1X57lB/qDxe1NS1krbwQuqVCX3JbcVT2q/aZNlIgtqfoBsD0X5jXdywAt747WsFWBQ=="/>
@@ -96,35 +122,6 @@ h2 { font-size: 15px; margin: 0 0 8px; } ul { margin: 4px 0 10px; padding-left: 
                 <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2482-2471.delta" sparkle:deltaFrom="2471" length="3345210" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="07HkZNlhrSBIZ0NiBK/rg4+V3xV+Av6SI7enpdhcDZkRfn5B3FCZ0Oh2ujbzZ0hqNIRR3NTabvaOjwO8OEPmCA=="/>
                 <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2482-2466.delta" sparkle:deltaFrom="2466" length="3684866" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UwmEvI2HwHutkpzjkkt+r0Qmcwoz7Wl+y/ygvGcufvrGEVL9hLsW9bw028VmSlxHv7rfZjKsND9VVJtUCFEVAw=="/>
                 <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2482-2463.delta" sparkle:deltaFrom="2463" length="3721054" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AjGr3vuJqMSQxOCEm4CTXD/YtxcfVbHnUMvEylvJWD8gpxN/LBeEK4b/7Y95dAosZ2x047suQv9Dbus1sSg9Dg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.34</title>
-            <pubDate>Wed, 09 Dec 2026 12:40:48 -0800</pubDate>
-            <sparkle:version>2478</sparkle:version>
-            <sparkle:shortVersionString>1.0.34</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<style>
-:root { color-scheme: light dark; }
-body { font-family: -apple-system, 'Helvetica Neue', sans-serif; font-size: 13px; color: #1a1a1a; margin: 12px; }
-@media (prefers-color-scheme: dark) { body { color: #e6e6e6; } }
-h2 { font-size: 15px; margin: 0 0 8px; } ul { margin: 4px 0 10px; padding-left: 20px; } li { margin-bottom: 3px; }
-</style>
-<h2>Asobi Review 1.0.34 (build 2478)</h2>
-<ul>
-<li><b>Side-by-Side Movie is now Compare Movie.</b> File ▸ Export Movie ▸ Compare Movie… exports side by side, stacked, or blended (Wipe, Difference, B Over A, B Add A). For every pair at once, set Export to Whole session.</li>
-<li><b>A 720 size</b> in the Compare Movie dialog. On UHD material, 33% is 720.</li>
-<li><b>Pair by Shot</b> now gives every repeated matte name its own row, including the last shot's.</li>
-</ul>
-]]></description>
-            <enclosure url="https://review.byautonomy.com/download/review/AsobiReview-1.0.34.2478.zip" length="84453386" type="application/octet-stream" sparkle:edSignature="ixt+Cg9EDsbsVqt7ANwi1Y2yJye1BIR2zVrWcZqxWJ5GXCs3jfmT33jldOLmx1kRp49qAS0MqxZd6xJH0QVZDw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2478-2475.delta" sparkle:deltaFrom="2475" length="1859450" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PqlampoO6z6dK7cyqr0O98TKDJvLmkBzUPR4TmquHs47Ilqn38h9B2JNYAxyePwA9iwBb2aQtLJsFthmI6shCQ=="/>
-                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2478-2471.delta" sparkle:deltaFrom="2471" length="2370022" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="B4KojmwkG6uIZFRH/i5pE2ZEIjwBvBa8WaMDnk8lA61uXN6N1HIwdTHHw3DUQecwGIW7W0BjiXIPsUnGAMntCA=="/>
-                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2478-2466.delta" sparkle:deltaFrom="2466" length="3240138" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1byu+DXaAskwH4YBmOnwRP4EptugqKcjPIsFZEbzSMEzqxlryo2PhrPs1xOprbQCWsYn6QpZdLUE8UfLgDCbDw=="/>
-                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2478-2463.delta" sparkle:deltaFrom="2463" length="3248750" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="P4MyeVB+cGxKG8qnhn8W0AHFQ2oD4TXX/EUy8t279eOKKsJlFAwAbYfj3GIubcNkIyiDaI4lvPjqyxl+p4zIBw=="/>
-                <enclosure url="https://review.byautonomy.com/download/review/Asobi%20Review2478-2457.delta" sparkle:deltaFrom="2457" length="7733814" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pBFnwqbPGIuEiMSVfKalYHcmByNJ24Wt6fkUor1QKXj1EINAjh/h9+O9pIE2DVEuUfUlt15bTlwk1w/F/P2vDQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
